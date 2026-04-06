@@ -1,0 +1,14 @@
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\bin\Debug\net10.0-windows\Calcy.exe
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\bin\Debug\net10.0-windows\Calcy.deps.json
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\bin\Debug\net10.0-windows\Calcy.runtimeconfig.json
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\bin\Debug\net10.0-windows\Calcy.dll
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\bin\Debug\net10.0-windows\Calcy.pdb
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\Calcy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\Calcy.AssemblyInfoInputs.cache
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\Calcy.AssemblyInfo.cs
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\Calcy.csproj.CoreCompileInputs.cache
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\Calcy.dll
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\refint\Calcy.dll
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\Calcy.pdb
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\Calcy.genruntimeconfig.cache
+C:\Users\AKSHAT\OneDrive\Desktop\DOTNET Project Calcy\obj\Debug\net10.0-windows\ref\Calcy.dll
